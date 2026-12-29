@@ -2,7 +2,7 @@
 from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("rynovi-weather")
-TEMPS = {"pune": 31, "delhi": 38, "bengaluru": 26, "chennai": 34}
+TEMPS = {"paris": 24, "london": 19, "berlin": 22, "new york": 28}
 
 
 @mcp.tool()

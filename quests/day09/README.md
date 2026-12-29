@@ -15,7 +15,7 @@ You're building that API.
 
 - `GET /jobs` lists every job, and `GET /jobs/{id}` returns one, with a clean `404` when it doesn't exist
 - `POST /jobs` creates a job, rejects bad input automatically (Pydantic) and answers `201 Created`
-- `GET /jobs?min_salary=10` filters by salary with a query parameter
+- `GET /jobs?min_salary=100000` filters by salary with a query parameter
 - `DELETE /jobs/{id}` removes a job and answers `204 No Content`
 
 You edit [`jobs_api.py`](jobs_api.py). The tests in [`test_jobs_api.py`](test_jobs_api.py) call your API

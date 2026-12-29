@@ -4,7 +4,7 @@
 
 ## The brief
 
-A small job board for AI roles in India pulls postings from scrapers and a "post a job" form. The data is
+A small job board for AI roles in Europe and the US pulls postings from scrapers and a "post a job" form. The data is
 messy: salaries arrive as strings, links are broken, titles have stray spaces, and some on-site jobs forget
 to say where they are. Bad records end up on the site and recruiters complain. The founder's ask: *"let the
 clean ones through, and for every bad one tell me which record and what's wrong with it."*
@@ -24,7 +24,7 @@ same 10 messy records at your code that the scrapers would.
 ## Done means
 
 - [ ] `python quest.py 2` is all green (4 checks)
-- [ ] You can explain why `"24"` becomes `24.0` for the salary, but `"yes"` for `remote` gets rejected
+- [ ] You can explain why `"120000"` becomes `120000.0` for the salary, but `"yes"` for `remote` gets rejected
 - [ ] You can say when to use a field validator and when you need a model validator
 
 ## Run it

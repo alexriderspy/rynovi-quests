@@ -14,7 +14,7 @@ DOCS = [
     {"id": "d4", "text": "Incident report: VPN outage root cause", "roles": {"it"}},
     {"id": "d5", "text": "Board meeting notes on salary budgets", "roles": {"leadership"}},
 ]
-USERS = {"riya": {"everyone", "it"}, "arjun": {"everyone"}, "meera": {"everyone", "hr"}}
+USERS = {"emma": {"everyone", "it"}, "noah": {"everyone"}, "grace": {"everyone", "hr"}}
 
 
 def can_read(user: str, doc: dict) -> bool:

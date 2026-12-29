@@ -20,7 +20,7 @@ def test_44_2_routes_through_the_graph():
 
 def test_44_3_pause_and_resume_from_a_checkpoint():
     g = build_graph(checkpointer=InMemorySaver(), interrupt_before=["math"])
-    cfg = {"configurable": {"thread_id": "riya-1"}}
+    cfg = {"configurable": {"thread_id": "emma-1"}}
     first = g.invoke({"question": "add 20 and 22"}, cfg)
     assert "answer" not in first, "the run should pause before the math node"
     assert g.get_state(cfg).next == ("math",)

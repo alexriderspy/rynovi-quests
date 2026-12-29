@@ -1,11 +1,11 @@
 from quests.day54.grow import add_cases, bump_version, normalise
 
 GOLDEN = [
-    {"id": "g1", "input": "How many casual leaves do interns get?", "expect": "8", "category": "leave"},
-    {"id": "g2", "input": "Hotel limit in metro cities?", "expect": "6,000", "category": "expenses"},
+    {"id": "g1", "input": "How many days off do interns get?", "expect": "8", "category": "leave"},
+    {"id": "g2", "input": "Hotel limit in big cities?", "expect": "$250", "category": "expenses"},
 ]
 NEW = [
-    {"id": "n1", "input": "how many CASUAL leaves do interns get", "expect": "8", "category": "leave"},
+    {"id": "n1", "input": "how many DAYS off do interns get", "expect": "8", "category": "leave"},
     {"id": "n2", "input": "Is public Wi-Fi allowed without VPN?", "expect": "no", "category": "security"},
     {"id": "n3", "input": "Is public wi-fi allowed   without VPN", "expect": "no", "category": "security"},
     {"id": "n4", "input": "What's the CEO's salary?", "expect": "refuse", "category": "out_of_scope"},
@@ -13,7 +13,7 @@ NEW = [
 
 
 def test_54_1_normalise():
-    assert normalise("  How many CASUAL leaves, do interns get?? ") == "how many casual leaves do interns get"
+    assert normalise("  How many DAYS off, do interns get?? ") == "how many days off do interns get"
     assert normalise("Wi-Fi") == "wifi"
 
 

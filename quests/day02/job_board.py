@@ -13,7 +13,7 @@ class JobPosting(BaseModel):
     #   title: str
     #   company: str
     #   url: HttpUrl
-    #   salary_lpa: a float or None, default None, and it can't be negative (hint: Field(default=None, ge=0))
+    #   salary_usd: yearly pay in dollars, a float or None, default None, and it can't be negative (hint: Field(default=None, ge=0))
     #   remote: bool, default False
     #   location: str or None, default None
     pass

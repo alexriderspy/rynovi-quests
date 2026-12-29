@@ -13,7 +13,7 @@ You're building the small script that answers those questions from any trace.
 ## What you'll build
 
 - A `slowest_step()` that finds the slowest span, skipping the root that covers the whole run
-- A `cost_rs()` that adds up the rupee cost of every model call from its tokens and the price table
+- A `cost_usd()` that adds up the dollar cost of every model call from its tokens and the price table
 - A `failures()` that lists each span with an error, along with the step it ran under
 
 You edit [`read_trace.py`](read_trace.py). The run you're reading is in [`trace.py`](trace.py), and the

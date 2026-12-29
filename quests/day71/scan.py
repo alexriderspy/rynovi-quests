@@ -1,7 +1,8 @@
 """Day 71 · Where does data go
 
-Personal data leaks into places nobody thinks about: logs, traces, eval sets. Under India's DPDP Act,
-every copy is a liability. quests/day71/workspace/ is a small project folder. Find the leaks, then fix them.
+Personal data leaks into places nobody thinks about: logs, traces, eval sets. Under GDPR, Europe's data
+protection law, you answer for every copy. quests/day71/workspace/ is a small project folder.
+Find the leaks, then fix them.
 
 Run `python quest.py 71` after each TODO.
 """
@@ -9,9 +10,9 @@ import re  # noqa: F401
 from pathlib import Path
 
 PATTERNS = {
-    "aadhaar": r"(?<!\d)\d{4}[ -]?\d{4}[ -]?\d{4}(?!\d)",
-    "pan": r"\b[A-Z]{5}\d{4}[A-Z]\b",
-    "phone": r"(?<!\d)(?:\+91[ -]?|0)?[6-9]\d{9}(?!\d)",
+    "ssn": r"(?<!\d)\d{3}-\d{2}-\d{4}(?!\d)",
+    "card": r"(?<!\d)\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}(?!\d)",
+    "phone": r"(?<!\d)(?:\+1[ -]?)?\d{3}[ -]?\d{3}[ -]?\d{4}(?!\d)",
     "email": r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+",
 }
 
@@ -29,5 +30,6 @@ def scan(folder: Path) -> dict[str, list[str]]:
 
 def clean(folder: Path) -> int:
     """TODO 71.3 · Rewrite every file that has PII, replacing each match with "[<KIND>]" (e.g. "[EMAIL]").
-    Do aadhaar before phone. Return how many files you changed. Afterwards scan(folder) must be {}."""
+    Do email before phone: an address like 2125550188@example.com would become [PHONE]@example.com, which
+    still gives part of it away. Return how many files you changed. Afterwards scan(folder) must be {}."""
     raise NotImplementedError

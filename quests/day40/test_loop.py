@@ -26,15 +26,15 @@ def test_40_2_answers_directly():
 
 def test_40_2_uses_tools_then_answers():
     model = ScriptedModel([
-        {"type": "tool_use", "id": "t1", "name": "weather", "input": {"city": "Pune"}},
+        {"type": "tool_use", "id": "t1", "name": "weather", "input": {"city": "Paris"}},
         {"type": "tool_use", "id": "t2", "name": "add", "input": {"a": 32, "b": 1}},
-        {"type": "text", "text": "Pune is 32°C. Tomorrow 33°C."},
+        {"type": "text", "text": "Paris is 32°C. Tomorrow 33°C."},
     ])
-    res = run_agent(model, TOOLS, "Weather in Pune?")
-    assert res.steps == 3 and res.text.startswith("Pune is 32")
+    res = run_agent(model, TOOLS, "Weather in Paris?")
+    assert res.steps == 3 and res.text.startswith("Paris is 32")
     assert len(res.messages) == 6
     second_call = model.seen[1]
-    assert second_call[-1] == {"role": "user", "content": [{"tool_use_id": "t1", "content": "32°C and sunny in Pune", "is_error": False}]}
+    assert second_call[-1] == {"role": "user", "content": [{"tool_use_id": "t1", "content": "32°C and sunny in Paris", "is_error": False}]}
 
 
 def test_40_3_step_limit():

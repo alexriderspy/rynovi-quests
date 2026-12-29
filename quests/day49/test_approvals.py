@@ -4,13 +4,13 @@ from quests.day49.approvals import decide, needs_approval, run
 
 TOOLS = {
     "lookup": lambda order_id: f"{order_id}: lost by courier",
-    "refund": lambda order_id, amount: f"refunded Rs {amount} for {order_id}",
+    "refund": lambda order_id, amount: f"refunded ${amount} for {order_id}",
     "send_email": lambda to, body: f"emailed {to}: {body}",
 }
 CALLS = [
     {"id": "c1", "name": "lookup", "input": {"order_id": "ORD-1042"}},
-    {"id": "c2", "name": "refund", "input": {"order_id": "ORD-1042", "amount": 1200}},
-    {"id": "c3", "name": "send_email", "input": {"to": "riya@example.com", "body": "Refund done!!"}},
+    {"id": "c2", "name": "refund", "input": {"order_id": "ORD-1042", "amount": 120}},
+    {"id": "c3", "name": "send_email", "input": {"to": "emma@example.com", "body": "Refund done!!"}},
 ]
 
 
@@ -32,10 +32,10 @@ def test_49_3_approve_edit_reject_and_resume():
     cp = decide(cp, "c2", "approve")
     out = run(CALLS, TOOLS, cp)
     assert out["status"] == "paused" and out["waiting_for"] == "c3"
-    cp = decide(out["checkpoint"], "c3", "edit", {"to": "riya@example.com", "body": "Your refund of Rs 1,200 is on its way."})
+    cp = decide(out["checkpoint"], "c3", "edit", {"to": "emma@example.com", "body": "Your refund of $120 is on its way."})
     done = run(CALLS, TOOLS, cp)
     assert done == {"status": "done", "results": [
-        "ORD-1042: lost by courier", "refunded Rs 1200 for ORD-1042", "emailed riya@example.com: Your refund of Rs 1,200 is on its way."]}
+        "ORD-1042: lost by courier", "refunded $120 for ORD-1042", "emailed emma@example.com: Your refund of $120 is on its way."]}
 
 
 def test_49_3_reject():

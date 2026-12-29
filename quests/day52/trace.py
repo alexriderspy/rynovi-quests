@@ -11,5 +11,5 @@ TRACE = [
     {'id': 's6', 'parent': 's0', 'name': 'check_draft', 'kind': 'llm', 'model': 'small', 'start_ms': 8920, 'end_ms': 9380, 'tokens_in': 1200, 'tokens_out': 30},
 ]
 
-# Rupees per million tokens.
-PRICES = {"small": {"in": 80, "out": 320}, "large": {"in": 250, "out": 1250}}
+# Dollars per million tokens.
+PRICES = {"small": {"in": 1, "out": 5}, "large": {"in": 3, "out": 15}}

@@ -4,7 +4,7 @@
 
 ## The brief
 
-A travel startup in Pune has a small MCP server that reports the weather in Indian cities. Their support
+A travel startup in Berlin has a small MCP server that reports the weather in a few big cities. Their support
 bot needs to use it, but nobody wants to hand-write a tool definition for every server they add later.
 The lead says: *"if a server can describe its own tools, our code should just ask it."*
 

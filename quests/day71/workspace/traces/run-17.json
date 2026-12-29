@@ -1,1 +1,1 @@
-{"run": "run-17", "steps": [{"tool": "lookup_customer", "input": "aadhaar 1234 5678 9012"}, {"tool": "draft_reply", "output": "Hi Arjun, your refund is on its way."}]}
+{"run": "run-17", "steps": [{"tool": "lookup_customer", "input": "card 4242 4242 4242 4242"}, {"tool": "draft_reply", "output": "Hi Noah, your refund is on its way."}]}

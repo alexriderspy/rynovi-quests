@@ -22,15 +22,16 @@ def extract_text(path: Path) -> str:
 
 
 def find_total(text: str) -> float | None:
-    """TODO 10.2 · Find the line "Total: Rs 12,449.00" and return 12449.0.
-    Careful: "Subtotal: Rs ..." is NOT the total. Return None if there's no total.
-    (hint: a regex like r"^Total: Rs ([\\d,]+\\.\\d\\d)" with re.MULTILINE, then remove the commas)"""
+    """TODO 10.2 · Find the line "Total: $1,260.00" and return 1260.0.
+    Careful: "Subtotal: $..." is NOT the total. Return None if there's no total.
+    (hint: a regex like r"^Total: \\$([\\d,]+\\.\\d\\d)" with re.MULTILINE, then remove the commas.
+    The dollar sign needs a backslash, because a plain $ means "end of line" in a regex)"""
     raise NotImplementedError
 
 
 def line_items(path: Path) -> list[dict]:
     """TODO 10.3 · Read the table on the first page and return one dict per row, skipping the header:
-    {"item": "GPU hours (A100)", "qty": 12, "amount": 18000.0}"""
+    {"item": "GPU hours (A100)", "qty": 600, "amount": 1500.0}"""
     raise NotImplementedError
 
 

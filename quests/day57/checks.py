@@ -9,8 +9,8 @@ Run `python quest.py 57` after each TODO.
 import re  # noqa: F401
 
 ANSWERS = [
-    {"id": "q1", "answer": "Interns get 8 casual leaves [1].", "sources": [1, 2]},
-    {"id": "q2", "answer": "Hotels are capped at Rs 6,000 a night [3].", "sources": [1]},
+    {"id": "q1", "answer": "Interns get 8 days off [1].", "sources": [1, 2]},
+    {"id": "q2", "answer": "Hotels are capped at $250 a night [3].", "sources": [1]},
     {"id": "q3", "answer": "You can work from home on Mondays and Fridays.", "sources": [1]},
     {"id": "q4", "answer": "The learning budget is [insert amount] a year [1].", "sources": [1]},
     {"id": "q5", "answer": " ".join(["Expenses must be filed within 30 days [1]."] * 15), "sources": [1]},

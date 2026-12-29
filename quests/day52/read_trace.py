@@ -18,8 +18,8 @@ def slowest_step(trace: list[dict]) -> tuple[str, int]:
     raise NotImplementedError
 
 
-def cost_rs(trace: list[dict]) -> float:
-    """TODO 52.2 · Total cost of the run in rupees, rounded to 4 decimals. For every "llm" span:
+def cost_usd(trace: list[dict]) -> float:
+    """TODO 52.2 · Total cost of the run in dollars, rounded to 4 decimals. For every "llm" span:
         tokens_in / 1e6 * PRICES[model]["in"] + tokens_out / 1e6 * PRICES[model]["out"]"""
     raise NotImplementedError
 

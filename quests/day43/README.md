@@ -4,8 +4,8 @@
 
 ## The brief
 
-A career-guidance chatbot for students forgets everything between sessions. Riya told it last month
-she lives in Pune and prefers Python, and today it asks again. Worse, she has since moved to Bengaluru.
+A career-guidance chatbot for students forgets everything between sessions. Emma told it last month
+she lives in Paris and prefers Python, and today it asks again. Worse, she has since moved to Berlin.
 The product lead wants: *"remember what matters, bring up only what's relevant, and update it when life
 changes."*
 
@@ -37,7 +37,7 @@ python quest.py 43   # checks your work and points at the next TODO
 Pick one to turn this into something you'd show in an interview:
 
 - Save the store to a JSON or SQLite file so memory survives a restart
-- Use embeddings and your Day 34 index for recall, so "Bengaluru" matches "Bangalore"
+- Use embeddings and your Day 34 index for recall, so "NYC" matches "New York"
 - Keep a dated history of each fact and add a "what do you know about me?" command
 
 ## Put it on your GitHub

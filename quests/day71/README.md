@@ -1,19 +1,20 @@
 # Mini-project 71 · PII scanner for project files
 
-**Day 71 · about 30 minutes · regex, PII detection, DPDP Act**
+**Day 71 · about 30 minutes · regex, PII detection, GDPR**
 
 ## The brief
 
-A lending startup is getting ready for a data-protection review under India's DPDP Act. Their app database
-is locked down, but nobody has checked the logs, traces and eval files their AI team keeps in the repo.
+A lending startup with customers in Europe and the US is getting ready for a GDPR review. GDPR is Europe's
+data protection law. Their app database is locked down, but nobody has checked the logs, traces and eval
+files their AI team keeps in the repo.
 The compliance lead asks: *"tell me every file that has personal data in it, then clean those files up."*
 
 You're building the scanner that answers that, and the clean-up.
 
 ## What you'll build
 
-- A `find_pii()` that spots Aadhaar numbers, PAN numbers, phone numbers and email addresses in a piece of
-  text
+- A `find_pii()` that spots US social security numbers (SSNs), payment card numbers, phone numbers and email
+  addresses in a piece of text
 - A `scan()` that walks a project folder and reports which files hold which kinds of personal data
 - A `clean()` that rewrites only the files with personal data, replacing each match with a label like
   `[EMAIL]`, so a fresh scan finds nothing
@@ -24,7 +25,7 @@ You edit [`scan.py`](scan.py). It runs on the sample project in [`workspace/`](w
 ## Done means
 
 - [ ] `python quest.py 71` is all green (3 checks)
-- [ ] You can explain why Aadhaar must be replaced before phone numbers
+- [ ] You can explain why emails must be replaced before phone numbers
 - [ ] You can name two places in an AI project where personal data ends up without anyone noticing
 
 ## Run it
@@ -40,7 +41,7 @@ The checks run your `clean()` on a copy of `workspace/`. If you try it yourself,
 Pick one to turn this into something you'd show in an interview:
 
 - Turn the scanner into a pre-commit hook that blocks a commit when it finds personal data
-- Add a check for valid Aadhaar numbers (they use the Verhoeff checksum) to cut false positives
+- Add a check for valid card numbers (they use the Luhn checksum) to cut false positives
 - Print an HTML report with each file, the kinds found and the line numbers, for the compliance team
 
 ## Put it on your GitHub

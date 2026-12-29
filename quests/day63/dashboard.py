@@ -20,10 +20,10 @@ def step_cost(step: dict) -> float:
 
 
 def cost_per_task(runs: list[dict]) -> dict[str, float]:
-    """TODO 63.2 · Average cost in rupees of one run of each task (sum of its steps), rounded to 3 decimals."""
+    """TODO 63.2 · Average cost in dollars of one run of each task (sum of its steps), rounded to 4 decimals."""
     raise NotImplementedError
 
 
 def costliest_step(runs: list[dict]) -> tuple[str, float]:
-    """TODO 63.3 · Which step name costs the most across all runs: (name, total rupees rounded to 2 decimals)."""
+    """TODO 63.3 · Which step name costs the most across all runs: (name, total dollars rounded to 2 decimals)."""
     raise NotImplementedError

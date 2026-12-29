@@ -8,7 +8,7 @@ NOTES = [
     {'trace': 't005', 'note': 'sounded dismissive', 'category': 'rude tone'},
     {'trace': 't006', 'note': 'cited the wrong section for hotel limits', 'category': 'wrong policy cited'},
     {'trace': 't007', 'note': 'used the old deadline', 'category': 'ignored the date'},
-    {'trace': 't008', 'note': 'said Rs 8,000 when no number exists', 'category': 'made up a number'},
+    {'trace': 't008', 'note': 'said $300 when no number exists', 'category': 'made up a number'},
     {'trace': 't009', 'note': 'wrong document for parental leave', 'category': 'wrong policy cited'},
     {'trace': 't010', 'note': "used last year's limit", 'category': 'ignored the date'},
     {'trace': 't011', 'note': 'ignored the date in the question', 'category': 'ignored the date'},

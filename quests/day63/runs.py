@@ -203,5 +203,5 @@ RUNS = [
     {'run': 'r200', 'task': 'answer_question', 'latency_ms': 4264, 'steps': [{'name': 'classify', 'model': 'small', 'tokens_in': 760, 'tokens_out': 10}, {'name': 'retrieve_and_answer', 'model': 'large', 'tokens_in': 4062, 'tokens_out': 522}]},
 ]
 
-# Rupees per million tokens.
-PRICES = {"small": {"in": 80, "out": 320}, "large": {"in": 250, "out": 1250}}
+# Dollars per million tokens.
+PRICES = {"small": {"in": 1, "out": 5}, "large": {"in": 3, "out": 15}}

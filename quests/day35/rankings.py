@@ -4,7 +4,7 @@ Don't edit this file."""
 QUERIES = [
     {'query': 'error code XJ-204 on checkout', 'relevant': 'D00', 'bm25': ['D00', 'D09', 'D04', 'D07', 'D06', 'D16', 'D17'], 'dense': ['D02', 'D14', 'D11', 'D19', 'D00', 'D10', 'D15']},
     {'query': 'refund for order #88123', 'relevant': 'D02', 'bm25': ['D02', 'D12', 'D05', 'D10', 'D01', 'D08', 'D00'], 'dense': ['D17', 'D15', 'D04', 'D03', 'D02', 'D14', 'D11']},
-    {'query': 'GST number on invoices', 'relevant': 'D04', 'bm25': ['D04', 'D15', 'D05', 'D03', 'D01', 'D06', 'D18'], 'dense': ['D11', 'D13', 'D14', 'D07', 'D04', 'D12', 'D19']},
+    {'query': 'VAT number on invoices', 'relevant': 'D04', 'bm25': ['D04', 'D15', 'D05', 'D03', 'D01', 'D06', 'D18'], 'dense': ['D11', 'D13', 'D14', 'D07', 'D04', 'D12', 'D19']},
     {'query': 'API key rotation steps', 'relevant': 'D06', 'bm25': ['D06', 'D01', 'D04', 'D08', 'D12', 'D00', 'D11'], 'dense': ['D15', 'D05', 'D17', 'D07', 'D06', 'D16', 'D19']},
     {'query': 'Section 4.2 data retention', 'relevant': 'D08', 'bm25': ['D08', 'D02', 'D15', 'D09', 'D00', 'D17', 'D05'], 'dense': ['D01', 'D12', 'D04', 'D10', 'D08', 'D14', 'D19']},
     {'query': "my payment didn't go through", 'relevant': 'D10', 'bm25': ['D12', 'D08', 'D03', 'D07', 'D10', 'D02', 'D18'], 'dense': ['D10', 'D16', 'D17', 'D01', 'D15', 'D13', 'D06']},

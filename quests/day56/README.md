@@ -36,7 +36,7 @@ python quest.py 56   # checks your work and points at the next TODO
 
 Pick one to turn this into something you'd show in an interview:
 
-- Add a cost score: give each tool a rupee price and report the money wasted by the wanderers
+- Add a cost score: give each tool a dollar price and report the money wasted by the wanderers
 - Break the report down by task (`book_visit`, `refund`, `answer_faq`) to see which one wanders most
 - Record real runs from the agent you built on Day 40 and score them with the same functions
 

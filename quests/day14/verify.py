@@ -30,7 +30,7 @@ def parse(raw: str) -> Invoice | None:
 def problems(inv: Invoice) -> list[str]:
     """TODO 14.3 · Check the invoice in plain Python and list what's wrong:
       "no lines"        when lines is empty
-      "total mismatch"  when the sum of qty × unit_price differs from total by more than 1 rupee
+      "total mismatch"  when the sum of qty × unit_price differs from total by more than 1 dollar
     An invoice with nothing wrong gives []."""
     raise NotImplementedError
 

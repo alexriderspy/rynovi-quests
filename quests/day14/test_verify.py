@@ -16,7 +16,7 @@ def test_14_1_schema():
 
 def test_14_2_parses_good_replies():
     inv = parse(OUTPUTS[0])
-    assert isinstance(inv, Invoice) and inv.invoice_no == "CP-101" and inv.lines[0].qty == 40
+    assert isinstance(inv, Invoice) and inv.invoice_no == "BD-101" and inv.lines[0].qty == 40
 
 
 def test_14_2_rejects_broken_replies():
@@ -30,7 +30,7 @@ def test_14_3_checks_the_maths():
     assert problems(parse(OUTPUTS[0])) == []
     assert problems(parse(OUTPUTS[1])) == []
     assert problems(parse(OUTPUTS[3])) == ["total mismatch"]
-    assert problems(parse(OUTPUTS[6])) == [], "349.5 x 18 = 6291.0, within 1 rupee of 6291.4"
+    assert problems(parse(OUTPUTS[6])) == [], "14.5 x 18 = 261.0, within 1 dollar of 261.4"
     assert problems(parse(OUTPUTS[8])) == ["total mismatch"]
 
 
@@ -40,6 +40,6 @@ def test_14_3_empty_invoice():
 
 def test_14_4_routes_everything():
     assert route(OUTPUTS) == {
-        "accepted": ["CP-101", "CD-7781", "ZM-31"],
-        "review": ["reply 2", "OH-55", "BD-2", "reply 5", "reply 7", "AZ-77", "reply 9"],
+        "accepted": ["BD-101", "CD-7781", "LK-31"],
+        "review": ["reply 2", "OH-55", "SP-2", "reply 5", "reply 7", "TM-77", "reply 9"],
     }

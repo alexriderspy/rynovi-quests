@@ -1,7 +1,7 @@
 from quests.day48.context import compress, run_with_budget, split, tokens
 
 SYSTEM = {"role": "system", "content": "You are a research agent."}
-PIN = {"role": "user", "content": "Remember: the report is due Friday for Ananya.", "pinned": True}
+PIN = {"role": "user", "content": "Remember: the report is due Friday for Olivia.", "pinned": True}
 STEPS = [{"role": "user" if i % 2 else "assistant", "content": f"step {i} " + "result text " * 6} for i in range(30)]
 
 

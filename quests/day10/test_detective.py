@@ -5,7 +5,7 @@ DIGITAL, TABLE, SCAN = INVOICES / "digital.pdf", INVOICES / "table.pdf", INVOICE
 
 def test_10_1_reads_text():
     text = extract_text(DIGITAL)
-    assert "Chai Point Supplies" in text and "CPS-2026-0412" in text
+    assert "Blue Door Coffee Supplies" in text and "BDC-2026-0412" in text
 
 
 def test_10_1_scan_gives_empty_text():
@@ -13,20 +13,20 @@ def test_10_1_scan_gives_empty_text():
 
 
 def test_10_2_finds_the_total_not_the_subtotal():
-    assert find_total(extract_text(DIGITAL)) == 12449.0
-    assert find_total(extract_text(TABLE)) == 25500.5
+    assert find_total(extract_text(DIGITAL)) == 1260.0
+    assert find_total(extract_text(TABLE)) == 2250.5
 
 
 def test_10_2_no_total():
-    assert find_total("Subtotal: Rs 100.00") is None
+    assert find_total("Subtotal: $100.00") is None
 
 
 def test_10_3_line_items():
     items = line_items(TABLE)
     assert items == [
-        {"item": "GPU hours (A100)", "qty": 12, "amount": 18000.0},
-        {"item": "Vector DB, monthly", "qty": 1, "amount": 4500.5},
-        {"item": "Support plan", "qty": 2, "amount": 3000.0},
+        {"item": "GPU hours (A100)", "qty": 600, "amount": 1500.0},
+        {"item": "Vector DB, monthly", "qty": 1, "amount": 450.5},
+        {"item": "Support plan", "qty": 2, "amount": 300.0},
     ]
     assert sum(i["amount"] for i in items) == find_total(extract_text(TABLE)), "the lines should add up to the total"
 

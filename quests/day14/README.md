@@ -16,7 +16,7 @@ replies in [`outputs.py`](outputs.py). No API key needed.
 
 - A Pydantic schema for an invoice and its lines, where quantity is at least 1 and prices and totals can't be negative
 - `parse()`, which turns one raw reply into an `Invoice`, or `None` when it's broken JSON or doesn't fit the schema
-- `problems()`, which checks the maths in plain Python: no lines, or line items that don't add up to the total (within 1 rupee)
+- `problems()`, which checks the maths in plain Python: no lines, or line items that don't add up to the total (within 1 dollar)
 - `route()`, which sorts every reply into accepted or sent to a person for review
 
 You edit [`verify.py`](verify.py). The tests in [`test_verify.py`](test_verify.py) check each reply ends up

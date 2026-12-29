@@ -11,7 +11,7 @@ def test_47_1_discovers_tools():
 
 
 def test_47_2_calls_tools():
-    assert asyncio.run(call(SERVER, "get_weather", {"city": "pune"})) == "Pune: 31°C"
+    assert asyncio.run(call(SERVER, "get_weather", {"city": "paris"})) == "Paris: 24°C"
     assert asyncio.run(call(SERVER, "to_fahrenheit", {"celsius": 38})) == "100.4"
 
 

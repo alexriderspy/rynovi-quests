@@ -7,14 +7,14 @@ ISSUES = [
     {'title': 'Upload fails for PNG over 5MB', 'label': 'bug', 'baseline': 'bug', 'base': 'bug', 'finetune': 'bug'},
     {'title': 'Is there an API rate limit?', 'label': 'question', 'baseline': 'question', 'base': 'bug', 'finetune': 'question'},
     {'title': 'Why is my invoice total different?', 'label': 'question', 'baseline': 'bug', 'base': 'bug', 'finetune': 'question'},
-    {'title': 'Search returns nothing for Hindi text', 'label': 'bug', 'baseline': 'bug', 'base': 'bug', 'finetune': 'bug'},
+    {'title': 'Search returns nothing for Greek text', 'label': 'bug', 'baseline': 'bug', 'base': 'bug', 'finetune': 'bug'},
     {'title': 'Allow bulk delete', 'label': 'feature', 'baseline': 'feature', 'base': 'feature', 'finetune': 'feature'},
     {'title': 'Export to Google Sheets', 'label': 'feature', 'baseline': 'feature', 'base': 'bug', 'finetune': 'question'},
     {'title': 'Memory leak after 1 hour', 'label': 'bug', 'baseline': 'bug', 'base': 'question', 'finetune': 'bug'},
     {'title': 'Can I self-host this?', 'label': 'question', 'baseline': 'question', 'base': 'question', 'finetune': 'question'},
     {'title': 'Add webhooks for new orders', 'label': 'feature', 'baseline': 'feature', 'base': 'feature', 'finetune': 'feature'},
     {'title': "What does 'pending' status mean?", 'label': 'question', 'baseline': 'question', 'base': 'question', 'finetune': 'question'},
-    {'title': 'Add Tamil translation', 'label': 'feature', 'baseline': 'feature', 'base': 'bug', 'finetune': 'feature'},
+    {'title': 'Add Danish translation', 'label': 'feature', 'baseline': 'feature', 'base': 'bug', 'finetune': 'feature'},
     {'title': '500 error on /settings', 'label': 'bug', 'baseline': 'bug', 'base': 'bug', 'finetune': 'bug'},
     {'title': 'Add keyboard shortcuts', 'label': 'feature', 'baseline': 'feature', 'base': 'feature', 'finetune': 'feature'},
     {'title': 'How to reset my API key?', 'label': 'question', 'baseline': 'question', 'base': 'bug', 'finetune': 'question'},
@@ -39,5 +39,5 @@ ISSUES = [
     {'title': 'Show usage stats per team', 'label': 'feature', 'baseline': 'feature', 'base': 'bug', 'finetune': 'question'},
 ]
 
-# Rupees per 1,000 issues labelled, all costs included.
-COST_PER_1K = {"baseline": 2.0, "base": 180.0, "finetune": 25.0}
+# Dollars per 1,000 issues labelled, all costs included.
+COST_PER_1K = {"baseline": 0.02, "base": 2.0, "finetune": 0.3}
